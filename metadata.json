@@ -1,0 +1,5 @@
+{
+  "name": "Remix: ForwardWorkx Proposal Generator",
+  "description": "Automated RFP and proposal generation tool for ForwardWorkx services. Features AI-powered executive summaries, dynamic pricing, and instant PDF generation.",
+  "requestFramePermissions": []
+}
